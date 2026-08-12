@@ -1,0 +1,15 @@
+# AI Vision Lab - Python dependencies
+#
+# Install with:  pip install -r requirements.txt
+#
+# Tesseract OCR itself is a separate system binary and is NOT installed
+# via pip - see README.md > "Tesseract setup".
+
+opencv-contrib-python>=4.8,<5.0
+numpy>=1.24,<3.0
+pytesseract>=0.3.10,<1.0
+Pillow>=10.0,<13.0
+streamlit>=1.32,<2.0
+
+# --- development / testing (optional) ---
+pytest>=7.4

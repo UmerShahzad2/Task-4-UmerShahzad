@@ -1,0 +1,18 @@
+2026-08-12 20:48:29 | INFO     | app.detection.mobilenet_ssd | MobileNet-SSD model loaded and cached.
+2026-08-12 20:48:29 | INFO     | app.detection.mobilenet_ssd | Detection complete: 4 objects found (threshold=25%, time=0.158s)
+2026-08-12 20:58:05 | INFO     | app.detection.mobilenet_ssd | MobileNet-SSD model loaded and cached.
+2026-08-12 20:58:06 | INFO     | app.detection.mobilenet_ssd | Detection complete: 4 objects found (threshold=20%, time=0.138s)
+2026-08-12 21:15:35 | INFO     | app.detection.mobilenet_ssd | MobileNet-SSD model loaded and cached.
+2026-08-12 21:15:35 | INFO     | app.detection.mobilenet_ssd | Detection complete: 1 objects found (threshold=50%, time=0.119s)
+2026-08-12 21:17:49 | INFO     | app.detection.mobilenet_ssd | Detection complete: 2 objects found (threshold=50%, time=0.043s)
+2026-08-12 21:22:41 | INFO     | app.detection.mobilenet_ssd | Detection complete: 3 objects found (threshold=50%, time=0.078s)
+2026-08-12 21:22:42 | INFO     | app.detection.mobilenet_ssd | Detection complete: 3 objects found (threshold=50%, time=0.095s)
+2026-08-12 21:22:55 | INFO     | app.detection.mobilenet_ssd | Detection complete: 1 objects found (threshold=95%, time=0.074s)
+2026-08-12 21:23:03 | INFO     | app.detection.mobilenet_ssd | Detection complete: 6 objects found (threshold=10%, time=0.065s)
+2026-08-12 21:23:22 | INFO     | app.detection.mobilenet_ssd | Detection complete: 6 objects found (threshold=15%, time=0.062s)
+2026-08-12 21:23:30 | INFO     | app.detection.mobilenet_ssd | Detection complete: 6 objects found (threshold=20%, time=0.066s)
+2026-08-12 21:23:42 | INFO     | app.detection.mobilenet_ssd | Detection complete: 6 objects found (threshold=25%, time=0.087s)
+2026-08-12 21:23:49 | INFO     | app.detection.mobilenet_ssd | Detection complete: 5 objects found (threshold=35%, time=0.058s)
+2026-08-12 22:10:48 | INFO     | app.detection.mobilenet_ssd | MobileNet-SSD model loaded and cached.
+2026-08-12 22:10:48 | INFO     | app.detection.mobilenet_ssd | Detection complete: 5 objects found (threshold=30%, time=0.133s)
+2026-08-12 22:11:30 | INFO     | app.detection.mobilenet_ssd | Detection complete: 6 objects found (threshold=10%, time=0.060s)
